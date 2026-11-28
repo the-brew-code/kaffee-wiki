@@ -1,0 +1,128 @@
+{
+  "name": "obsidian-coffee",
+  "output": ".openmd-build",
+  "site": "https://the-brew-code.de",
+  "theme": {
+    "light": "coffee",
+    "dark": "coffee-dark"
+  },
+  "codeTheme": {
+    "light": "github-light",
+    "dark": "github-dark"
+  },
+  "favicon": "./.openmd/favicon.svg",
+  "language": "de",
+  "lineBreaks": "obsidian",
+  "shortcuts": {
+    "search": "mod+k"
+  },
+  "plugins": {
+    "explorer": {
+      "enabled": true,
+      "defaultCollapsed": true,
+      "position": "left"
+    },
+    "tags": {
+      "enabled": true,
+      "sidebar": true,
+      "note": false
+    },
+    "search": {
+      "enabled": true,
+      "mode": "palette"
+    },
+    "math": {
+      "enabled": true
+    },
+    "advancedTable": {
+      "enabled": true,
+      "sorting": true,
+      "search": true
+    },
+    "imageViewer": {
+      "enabled": true,
+      "fullscreen": true,
+      "download": true
+    },
+    "mediaViewer": {
+      "enabled": false
+    },
+    "metadata": {
+      "enabled": false,
+      "showModified": true,
+      "showReadingTime": true
+    },
+    "tableOfContents": {
+      "enabled": true
+    },
+    "backlinks": {
+      "enabled": true
+    },
+    "breadcrumbs": {
+      "enabled": true
+    },
+    "folderPages": {
+      "enabled": true
+    },
+    "linkedPages": {
+      "enabled": true
+    },
+    "frontmatter": {
+      "enabled": false,
+      "include": [],
+      "exclude": [],
+      "advancedTable": false,
+      "collapsible": false,
+      "defaultCollapsed": false,
+      "ratings": {
+        "enabled": false,
+        "keys": [
+          "rating"
+        ],
+        "max": 5
+      }
+    },
+    "cover": {
+      "enabled": false,
+      "property": "cover"
+    },
+    "excalidraw": {
+      "enabled": true
+    },
+    "wikiLinks": {
+      "enabled": true
+    },
+    "embeds": {
+      "enabled": true
+    },
+    "callouts": {
+      "enabled": true
+    },
+    "canvas": {
+      "enabled": true
+    },
+    "bases": {
+      "enabled": false
+    },
+    "blockIds": {
+      "enabled": true
+    },
+    "themeSwitcher": {
+      "enabled": true,
+      "mode": "intent"
+    },
+    "codeCopy": {
+      "enabled": true
+    },
+    "graph": {
+      "enabled": true,
+      "sidebar": true,
+      "depth": 1,
+      "folders": true
+    },
+    "sidebar": {
+      "enabled": true,
+      "collapsibleSections": true
+    }
+  }
+}
